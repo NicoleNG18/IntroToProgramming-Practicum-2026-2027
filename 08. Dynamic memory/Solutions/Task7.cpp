@@ -66,7 +66,7 @@ size_t readPositiveSize() {
         std::cin >> input;
     } while (input <= 0);
 
-    return static_cast<size_t>(input);
+    return input;
 }
 
 int main() {
